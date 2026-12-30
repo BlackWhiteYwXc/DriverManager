@@ -1,0 +1,444 @@
+[
+  {
+    "brand": "ATK",
+    "name": "ATK HUB",
+    "aliases": [
+      "ATK V HUB"
+    ],
+    "publishers": [],
+    "models": [],
+    "source": "https://desktop.atk.store/",
+    "mode": "客户端名称"
+  },
+  {
+    "brand": "VXE",
+    "name": "VXE HUB",
+    "aliases": [
+      "VXE R1"
+    ],
+    "publishers": [],
+    "models": [
+      "R1",
+      "Dragonfly",
+      "蜻蜓"
+    ],
+    "source": "https://www.atk.store/products/vxe-dragonfly-r1-series-wireless-mouse",
+    "mode": "共用 ATK 入口，保留 VXE 别名"
+  },
+  {
+    "brand": "狼蛛 AULA",
+    "name": "AULA Keyboard",
+    "aliases": [
+      "AULA Mouse",
+      "AULA F75",
+      "AULA A HUB",
+      "AULA F87"
+    ],
+    "publishers": [],
+    "models": [
+      "F75",
+      "F87",
+      "F99",
+      "F108",
+      "F805",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://www.aulacn.com/index/index/webdriver",
+    "mode": "品牌和型号或外设名称",
+    "guardedAliases": [
+      "A HUB"
+    ]
+  },
+  {
+    "brand": "达尔优 DAREU",
+    "name": "DAREU UniHub",
+    "aliases": [
+      "达尔优驱动",
+      "DAREU Driver"
+    ],
+    "publishers": [],
+    "models": [
+      "A950",
+      "A980",
+      "EK75",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://cn.dareu.com/drivers/",
+    "mode": "品牌和型号或外设名称",
+    "guardedAliases": [
+      "UniHub"
+    ]
+  },
+  {
+    "brand": "雷柏 Rapoo",
+    "name": "Rapoo A HUB",
+    "aliases": [
+      "雷柏游戏大厅",
+      "Rapoo Gaming",
+      "RapooGameDev"
+    ],
+    "publishers": [],
+    "models": [
+      "VT9",
+      "VT7",
+      "VT3",
+      "VT2",
+      "VT1",
+      "V500",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://rapoo.cn/downloadcenter",
+    "mode": "品牌和型号或外设名称",
+    "guardedAliases": [
+      "A HUB"
+    ]
+  },
+  {
+    "brand": "黑爵 AJAZZ",
+    "name": "AJAZZ Keyboard",
+    "aliases": [
+      "AJAZZ Mouse",
+      "黑爵驱动"
+    ],
+    "publishers": [],
+    "models": [
+      "AK820",
+      "AK680",
+      "AJ159",
+      "AJ199",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://www.a-jazz.com/h-col-155.html",
+    "mode": "品牌和型号或外设名称"
+  },
+  {
+    "brand": "珂芝 KZZI",
+    "name": "KZZI Keyboard",
+    "aliases": [
+      "珂芝驱动"
+    ],
+    "publishers": [],
+    "models": [
+      "K75",
+      "K98",
+      "Z98",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://www.kzzi.com/driver/",
+    "mode": "品牌和型号或外设名称"
+  },
+  {
+    "brand": "腹灵 FL-ESPORTS",
+    "name": "FL Esports Driver",
+    "aliases": [
+      "腹灵驱动",
+      "FL Esports Keyboard"
+    ],
+    "publishers": [
+      "FLEsports"
+    ],
+    "models": [
+      "FL100",
+      "F12V2",
+      "OG98",
+      "MK980",
+      "NX98",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://www.flesports.com/index.php/home/support/",
+    "mode": "品牌和型号或外设名称"
+  },
+  {
+    "brand": "Keychron",
+    "name": "Keychron Engine",
+    "aliases": [
+      "Keychron Mouse Software"
+    ],
+    "publishers": [],
+    "models": [],
+    "source": "https://www.keychron.com/pages/learn-more-how-to-use-keychron-mouse-software",
+    "mode": "客户端名称"
+  },
+  {
+    "brand": "NuPhy",
+    "name": "NuPhy Console",
+    "aliases": [
+      "NuPhy Field Console"
+    ],
+    "publishers": [],
+    "models": [],
+    "source": "https://nuphy.com/pages/nuphy-console",
+    "mode": "客户端名称"
+  },
+  {
+    "brand": "IQUNIX",
+    "name": "IQUNIX Software",
+    "aliases": [
+      "IQUNIX Driver"
+    ],
+    "publishers": [],
+    "models": [
+      "Nature65",
+      "Nature80"
+    ],
+    "source": "https://iqunix.com/pages/iqunix-super-custom-keyboard-kit-user-guide",
+    "mode": "客户端名称"
+  },
+  {
+    "brand": "RK Royal Kludge",
+    "name": "RK Keyboard",
+    "aliases": [
+      "Royal Kludge",
+      "RK Software",
+      "RK Gaming"
+    ],
+    "publishers": [
+      "RoyalKludge",
+      "RK"
+    ],
+    "models": [
+      "RK61",
+      "RK84",
+      "R75",
+      "RK98",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://rkgamingstore.com/pages/software",
+    "mode": "品牌和型号或外设名称"
+  },
+  {
+    "brand": "机械师 Machenike",
+    "name": "机械师控制中心",
+    "aliases": [
+      "Machenike Control Center"
+    ],
+    "publishers": [],
+    "models": [
+      "K7",
+      "M7",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://www.machenike.com/driver/",
+    "mode": "品牌和型号或外设名称",
+    "guardedAliases": [
+      "Control Center"
+    ]
+  },
+  {
+    "brand": "北通 BETOP",
+    "name": "北通游戏厅",
+    "aliases": [
+      "北通智控平台",
+      "北通助手",
+      "BEITONG Gaming Hall",
+      "BEITONG Game Center"
+    ],
+    "publishers": [
+      "BEITONG"
+    ],
+    "models": [],
+    "source": "https://www.betop-cn.com/",
+    "mode": "客户端名称"
+  },
+  {
+    "brand": "谷粒 GuliKit",
+    "name": "GuliKit Setup Tool",
+    "aliases": [],
+    "publishers": [],
+    "models": [],
+    "source": "https://setup.gulikit.com/",
+    "mode": "官网网页配置，跳过本地扫描",
+    "webOnly": true
+  },
+  {
+    "brand": "莱仕达 PXN",
+    "name": "PXN SimRacing",
+    "aliases": [
+      "PXN Sim Racing Software"
+    ],
+    "publishers": [],
+    "models": [],
+    "source": "https://ca.e-pxn.com/pages/download",
+    "mode": "客户端名称"
+  },
+  {
+    "brand": "漫步者 Edifier",
+    "name": "HECATE Connect Center",
+    "aliases": [
+      "HECATE Gaming Center",
+      "Edifier Gaming Center"
+    ],
+    "publishers": [
+      "HECATE"
+    ],
+    "models": [],
+    "source": "https://www.edifier.com/int/global/p/gaming-headphones/g2-s",
+    "mode": "客户端名称",
+    "guardedAliases": [
+      "Gaming Center"
+    ]
+  },
+  {
+    "brand": "飞傲 FiiO",
+    "name": "FiiO Control Panel",
+    "aliases": [
+      "FiiO USB DAC Control Panel",
+      "FiiOCpl",
+      "FiiOUsbAudioCpl"
+    ],
+    "publishers": [],
+    "models": [],
+    "source": "https://www.fiio.com/newsinfo/64182.html",
+    "mode": "托盘控制面板，仅在存在启动入口时识别"
+  },
+  {
+    "brand": "绘王 Huion",
+    "name": "HuionTablet",
+    "aliases": [
+      "Huion Tablet Driver",
+      "绘王数位板"
+    ],
+    "publishers": [],
+    "models": [],
+    "source": "https://support.huion.com/en/support/solutions/articles/44001163588-how-to-install-huion-drivers-on-windows",
+    "mode": "客户端名称"
+  },
+  {
+    "brand": "高漫 GAOMON",
+    "name": "GAOMONTablet",
+    "aliases": [
+      "GAOMON Driver",
+      "高漫数位板"
+    ],
+    "publishers": [],
+    "models": [],
+    "source": "https://support.gaomon.net/support/solutions/articles/44002671555",
+    "mode": "客户端名称"
+  },
+  {
+    "brand": "达摩鲨 Darmoshark",
+    "name": "Darmoshark Mouse",
+    "aliases": [
+      "达摩鲨鼠标驱动"
+    ],
+    "publishers": [],
+    "models": [
+      "N3",
+      "M3",
+      "M5",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://darmoshark.com/pages/mouse",
+    "mode": "品牌和型号或外设名称"
+  },
+  {
+    "brand": "万灵 WLMOUSE",
+    "name": "WLMOUSE Software",
+    "aliases": [
+      "WLMOUSE Driver",
+      "万灵竞记驱动"
+    ],
+    "publishers": [],
+    "models": [
+      "Beast",
+      "影63",
+      "花兽",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://chn.wlmouse.com/down.html",
+    "mode": "品牌和型号或外设名称"
+  },
+  {
+    "brand": "LAMZU",
+    "name": "LAMZU Mouse",
+    "aliases": [
+      "LAMZU Driver"
+    ],
+    "publishers": [],
+    "models": [
+      "Atlantis",
+      "Thorn",
+      "Maya",
+      "键盘",
+      "鼠标",
+      "耳机",
+      "keyboard",
+      "mouse",
+      "headset",
+      "驱动",
+      "gamingdriver"
+    ],
+    "source": "https://lamzu.com/pages/download",
+    "mode": "品牌和型号或外设名称"
+  }
+]

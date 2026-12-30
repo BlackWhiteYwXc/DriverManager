@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "HardwareHub (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "HardwareHub (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
