@@ -27,7 +27,7 @@
 
 ## 下载安装
 
-1. 打开本仓库的 [**最新发布页**](https://github.com/BlackWhiteYwXc/DriverManager/releases/latest)，在版本下方的 **Assets** 中下载 **`驱动管理器-Setup.exe`**。安装只需这一个文件，`Source code` 压缩包供开发者使用。
+1. 打开本仓库的 [**最新发布页**](https://github.com/BlackWhiteYwXc/DriverManager/releases/latest)，在版本下方的 **Assets** 中下载 **`DriverManager-Setup.exe`**。安装只需这一个文件，`Source code` 压缩包供开发者使用。
 2. 运行安装包，选择安装目录，按需勾选「创建桌面快捷方式」。例如，选择 `E:\Apps` 后，新安装的文件会放进 `E:\Apps\驱动管理器`。
 3. 点击「开始安装」，完成后点击「启动应用」。以后可以从桌面快捷方式或安装目录中的 `驱动管理器.exe` 打开。
 
@@ -41,7 +41,7 @@
 在下载目录打开 PowerShell，运行以下命令，将结果与同一版本发布附件中 `SHA256SUMS.txt` 的安装包记录对照。如果结果不同，请勿运行该文件。
 
 ```powershell
-Get-FileHash -LiteralPath '.\驱动管理器-Setup.exe' -Algorithm SHA256
+Get-FileHash -LiteralPath '.\DriverManager-Setup.exe' -Algorithm SHA256
 ```
 
 v1.0.0 的安装包未使用代码签名证书。校验值可用于比对文件内容，不能证明发布者身份。
@@ -119,7 +119,7 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Installer\build-instal
 
 | 输出路径 | 用途 |
 | --- | --- |
-| `release\驱动管理器-Setup.exe` | 可上传到 GitHub Releases 的离线安装包。 |
+| `release\驱动管理器-Setup.exe` | 离线安装包。发布到 GitHub Releases 前将副本命名为 `DriverManager-Setup.exe`，避免上传时丢失中文文件名。 |
 | `release\驱动管理器\` | 完整的多文件发布目录，可直接运行其中的 `驱动管理器.exe`。 |
 
 ## 反馈与贡献
